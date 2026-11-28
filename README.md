@@ -161,7 +161,7 @@ that makes it work, and we got no further.
 In November 2026 a Lean proof of the Riemann hypothesis for Dirichlet L-functions was made public
 (Alpöge, with Claude; shortened by L. Sernau as
 [`grh-lean`](https://github.com/lsernau/grh-lean)). I compiled the shortened version on my own
-machine; its main theorems depend only on the three standard axioms. Reading its module
+machine (details: [GRH_REPRODUCTION.md](GRH_REPRODUCTION.md)); its main theorems depend only on the three standard axioms. Reading its module
 documentation (not its proofs), we found that it uses a Frobenius congruence for the theta
 function of an elliptic curve with complex multiplication at each non-split prime, carried
 through a chain of theta lifts, and that the prime-by-prime divisibilities are added up with
